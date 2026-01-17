@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langgraph
+chromadb
+groq
+mss
+pytesseract
+sounddevice
+numpy
+opencv-python
+python-multipart
+httpx
+scipy
+pydantic-settings
+pydantic
